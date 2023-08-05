@@ -1,0 +1,2 @@
+Welcome to the PowerCode_Girls wiki!
+Description: AI-UnbiasedHER is an innovative software project that aims to identify and mitigate gender bias in AI algorithms and systems. The project focuses on creating tools for bias detection, developing ethical AI guidelines, and designing algorithms that promote fairness and inclusivity.
